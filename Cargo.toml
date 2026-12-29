@@ -2,6 +2,7 @@
 name = "starter-rust-crate"
 version = "0.1.0"
 edition = "2021"
+rust-version = "1.99"
 
 [dependencies]
 assertables = { version = "9.3.0" } # Assert macros for testing and runtime in production.
